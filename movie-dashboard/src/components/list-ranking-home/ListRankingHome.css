@@ -1,0 +1,24 @@
+.ranking-box-list {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 2rem;
+  margin: 2rem 10rem;
+  padding-bottom: 1rem;
+}
+
+.ranking-box-list {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.ranking-box {
+  min-width: 300px;
+  max-width: 350px;
+  background: linear-gradient(120deg, #fafafa, #f7fff8);
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 2px 4px 8px rgba(161, 41, 41, 0.3);
+  scroll-snap-align: start;
+  flex-shrink: 0;
+}

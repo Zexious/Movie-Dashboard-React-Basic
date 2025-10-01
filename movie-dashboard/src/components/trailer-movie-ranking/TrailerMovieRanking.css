@@ -1,0 +1,105 @@
+.trailer-home {
+    padding: 2rem;
+    background-color: #0d0d0d;
+    color: #ffffff;
+    font-family: 'Segoe UI', sans-serif;
+  }
+  
+  .trailer-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+  }
+  
+  .trailer-nav > div:first-child {
+    font-size: 1.5rem;
+    font-weight: bold;
+  }
+  
+  .tab-buttons button {
+    background-color: transparent;
+    color: #aaa;
+    border: none;
+    font-size: 1rem;
+    margin-left: 0.75rem;
+    cursor: pointer;
+    padding: 0.5rem 1rem;
+    transition: all 0.3s ease;
+    border-radius: 20px;
+  }
+  
+  .tab-buttons button.active {
+    background-color: #ffffff;
+    color: #000000;
+    font-weight: bold;
+  }
+  .trailer-list {
+    display: flex;
+    overflow-x: auto;
+    overflow-y: hidden;
+    gap: 1rem;
+    padding-bottom: 1rem;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+  }
+  
+  .trailer-list::-webkit-scrollbar {
+    height: 8px;
+  }
+  
+  .trailer-list::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 4px;
+  }
+  
+  .trailer-box {
+    flex: 0 0 auto;
+    width: 180px;
+  }
+  
+  
+  .trailer-box:hover {
+    transform: scale(1.03);
+  }
+  
+  .trailer-item {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .poster {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    display: block;
+    border-radius: 12px;
+    transition: opacity 0.3s ease;
+  }
+  
+  .trailer-info {
+    margin-top: 0.75rem;
+    padding: 0 0.5rem;
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: #fff;
+    text-align: center;
+  }
+  
+  .trailer-video {
+    position: relative;
+  }
+  
+  .play-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 2rem;
+    color: white;
+    background: rgba(0, 0, 0, 0.4);
+    padding: 0.5rem 1rem;
+    border-radius: 50%;
+    pointer-events: none;
+  }
+  

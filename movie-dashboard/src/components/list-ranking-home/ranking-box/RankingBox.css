@@ -1,0 +1,63 @@
+/* Container for each ranking box */
+.ranking-box {
+    min-width: 300px;
+    max-width: 350px;
+    background-color: #fff;
+    border-radius: 12px;
+    padding: 1rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    scroll-snap-align: start;
+    flex-shrink: 0;
+  }
+  /* Title Bar */
+  .ranking-title {
+    padding: 1rem;
+    background: linear-gradient(90deg, #00c9a7, #92fe9d);
+    color: #fff;
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-align: center;
+  }
+  
+  /* Each item in the list */
+  .ranking-list {
+    display: flex;
+    align-items: center;
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid #eee;
+    transition: background-color 0.2s ease-in-out;
+  }
+  
+  .ranking-list:last-child {
+    border-bottom: none;
+  }
+  
+  /* Hover effect */
+  .ranking-list:hover {
+    background-color: #f9f9f9;
+  }
+  
+  /* Index number */
+  .ranking-num {
+    font-weight: bold;
+    font-size: 1rem;
+    width: 2rem;
+    color: #555;
+  }
+  
+  /* Movie/TV title */
+  .ranking-name {
+    margin-left: 0.75rem;
+    font-size: 1rem;
+    font-weight: 500;
+    color: #333;
+    flex: 1;
+  }
+  
+  /* Media type icon */
+  .ranking-type {
+    font-size: 1.1rem;
+    margin-left: auto;
+    color: #666;
+  }
+  
